@@ -1,0 +1,33 @@
+{
+  "name": "zcash",
+  "version": "1.0.0",
+  "description": "Zcash Companion - Beginner-friendly Zcash toolkit",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "zcash",
+    "privacy",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@elemental-zcash/zaddr_wasm_parser": "^0.2.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6",
+    "vite-plugin-top-level-await": "^1.6.0",
+    "vite-plugin-wasm": "^3.6.0"
+  },
+  "overrides": {
+    "@swc/core": "1.12.14"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "@swc/core@1.12.14": true
+  }
+}

@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d19">
+    <meta name="description" content="Zcash Starter Kit — A beginner-friendly guide to Zcash, shielded transactions, address inspection and ZIP-321 payment requests.">
+
+    <title>Zcash Starter Kit | Learn. Explore. Protect.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home" class="logo" aria-label="Zcash Starter Kit Home">
+            🛡️ Zcash<span>Starter</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#learn">Learn</a>
+            <a href="#tools">Tools</a>
+            <a href="#workspace">Workspace</a>
+        </div>
+
+        <a href="#learn" class="primary-btn nav-cta">
+            Get Started →
+        </a>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="tag">YOUR GATEWAY TO ZCASH</span>
+
+                <h1>
+                    Discover Zcash.<br>
+                    <span>Understand Privacy.</span>
+                </h1>
+
+                <p>
+                    Your beginner-friendly companion to explore Zcash,
+                    understand shielded transactions, inspect addresses
+                    and create payment requests.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#learn" class="primary-btn">
+                        Start Exploring →
+                    </a>
+
+                    <a href="#tools" class="secondary-btn">
+                        Explore Tools
+                    </a>
+                </div>
+
+                <div class="hero-trust">
+                    <span>✓ Beginner Friendly</span>
+                    <span>✓ Interactive Learning</span>
+                    <span>✓ Practical Tools</span>
+                </div>
+
+            </div>
+
+            <div class="hero-card">
+
+                <div class="hero-card-top">
+                    <span class="tag">THE ZCASH EXPERIENCE</span>
+                    <span class="status">● READY TO EXPLORE</span>
+                </div>
+
+                <div class="shield">🛡️</div>
+
+                <h3>Privacy by Design</h3>
+
+                <p>
+                    Understand how Zcash gives users the choice
+                    between transparent and shielded transactions.
+                </p>
+
+                <div class="privacy-points">
+                    <div>
+                        <span>🔓</span>
+                        Transparent Transactions
+                    </div>
+
+                    <div>
+                        <span>🔐</span>
+                        Shielded Transactions
+                    </div>
+
+                    <div>
+                        <span>🧩</span>
+                        Unified Addresses
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INTRO STRIP -->
+        <section class="intro-strip">
+            <div>
+                <strong>LEARN</strong>
+                <span>Understand the fundamentals</span>
+            </div>
+
+            <div>
+                <strong>EXPLORE</strong>
+                <span>Discover privacy concepts</span>
+            </div>
+
+            <div>
+                <strong>USE</strong>
+                <span>Try practical Zcash tools</span>
+            </div>
+        </section>
+
+        <!-- LEARNING CENTER -->
+        <section class="section" id="learn">
+
+            <div class="section-heading">
+                <span class="tag">01 / LEARNING CENTER</span>
+
+                <h2>Start with the basics.</h2>
+
+                <p>
+                    Build your understanding of Zcash, from
+                    blockchain fundamentals to wallet safety.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="feature-card">
+                    <div class="card-icon">₿</div>
+
+                    <span class="card-label">FUNDAMENTALS</span>
+
+                    <h3>What is Zcash?</h3>
+
+                    <p>
+                        Discover ZEC, blockchain technology
+                        and the importance of financial privacy.
+                    </p>
+
+                    <button onclick="showLesson('zcash')">
+                        Explore Lesson →
+                    </button>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon">🔐</div>
+
+                    <span class="card-label">PRIVACY</span>
+
+                    <h3>Shielded Transactions</h3>
+
+                    <p>
+                        Understand transparent and shielded
+                        transaction flows and zero-knowledge proofs.
+                    </p>
+
+                    <button onclick="showLesson('privacy')">
+                        Explore Lesson →
+                    </button>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon">👛</div>
+
+                    <span class="card-label">GETTING STARTED</span>
+
+                    <h3>Zcash Wallets</h3>
+
+                    <p>
+                        Learn about wallet addresses, Unified
+                        Addresses and essential wallet safety.
+                    </p>
+
+                    <button onclick="showLesson('wallet')">
+                        Explore Lesson →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- TOOLS -->
+        <section class="section tools-section" id="tools">
+
+            <div class="section-heading">
+                <span class="tag">02 / PRACTICAL TOOLKIT</span>
+
+                <h2>Learn by doing.</h2>
+
+                <p>
+                    Explore interactive utilities designed to
+                    make Zcash easier to understand and use.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="feature-card">
+                    <div class="card-icon">🔎</div>
+
+                    <span class="card-label">ADDRESS ANALYSIS</span>
+
+                    <h3>Address Inspector</h3>
+
+                    <p>
+                        Validate Zcash addresses, identify
+                        address types and inspect Unified Address receivers.
+                    </p>
+
+                    <button onclick="showTool('address')">
+                        Open Inspector →
+                    </button>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon">🔄</div>
+
+                    <span class="card-label">INTERACTIVE LEARNING</span>
+
+                    <h3>Privacy Simulator</h3>
+
+                    <p>
+                        Explore the four major transparent
+                        and shielded transaction combinations.
+                    </p>
+
+                    <button onclick="showTool('privacy')">
+                        Launch Simulator →
+                    </button>
+                </article>
+
+                <article class="feature-card">
+                    <div class="card-icon">💱</div>
+
+                    <span class="card-label">QUICK CALCULATION</span>
+
+                    <h3>ZEC Calculator</h3>
+
+                    <p>
+                        Estimate the INR value of ZEC using
+                        your manually entered exchange rate.
+                    </p>
+
+                    <button onclick="showTool('calculator')">
+                        Open Calculator →
+                    </button>
+                </article>
+
+                <article class="feature-card payment-card">
+                    <div class="card-icon">📲</div>
+
+                    <span class="card-label">ZIP-321 STANDARD</span>
+
+                    <h3>Payment Request Builder</h3>
+
+                    <p>
+                        Create Zcash payment URIs with optional
+                        amounts, memos, labels and QR codes.
+                    </p>
+
+                    <button onclick="showTool('payment')">
+                        Create Payment Request →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- WORKSPACE -->
+        <section class="workspace" id="workspace">
+
+            <div class="workspace-heading">
+                <span class="tag">03 / INTERACTIVE WORKSPACE</span>
+
+                <h2>Your Zcash workspace.</h2>
+
+                <p>
+                    Select a lesson or tool above and start exploring.
+                </p>
+            </div>
+
+            <div id="workspace-content">
+                <div class="workspace-empty">
+                    <div class="workspace-icon">⚡</div>
+
+                    <h3>Ready when you are.</h3>
+
+                    <p>
+                        Your learning and practical tools
+                        will appear here.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- DISCLAIMER -->
+        <section class="disclaimer">
+            <span>🛡️</span>
+
+            <div>
+                <strong>Built for learning and exploration.</strong>
+
+                <p>
+                    Zcash Starter Kit is an independent educational project,
+                    not an official Zcash wallet. Never share your private
+                    keys or recovery phrase.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">🛡️ Zcash<span>Starter</span></div>
+
+                <p>
+                    Learn. Explore. Understand privacy.
+                </p>
+            </div>
+
+            <div class="footer-note">
+                An independent project built for the Zcash community.
+                <br>
+                Made with curiosity and a passion for privacy.
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Zcash Starter Kit</span>
+            <span>Educational project · Not an official wallet</span>
+        </div>
+
+    </footer>
+
+    <script type="module" src="/script.js"></script>
+
+</body>
+</html>
